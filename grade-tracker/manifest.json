@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "IITM Grade Planner",
+  "version": "0.1.0",
+  "description": "On the IITM BS dashboard: best possible grade, end-term marks needed, GAA, end-term eligibility and Google Calendar reminders.",
+  "content_scripts": [
+    {
+      "matches": ["https://ds.study.iitm.ac.in/student_dashboard/*"],
+      "js": ["grading.js", "content.js"]
+    }
+  ]
+}
