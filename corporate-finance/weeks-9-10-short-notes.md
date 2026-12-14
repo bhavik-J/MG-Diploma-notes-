@@ -1,7 +1,7 @@
 # Corporate Finance Weeks 9–10 — Short Notes
 
 Returns, risk, diversification and CAPM. ★ = asked in a graded question.
-Sources: "Returns, Risk & Diversification" slides, the instructor's return and portfolio-variance numericals, and the Week 9 and 10 graded assignments (reviewed). The course has no Week 11 content yet. Week 10's beta and CAPM part has no slides; it follows the assignment and standard theory.
+Sources: "Assets, Investment and Returns" and "Returns, Risk & Diversification" slides, the instructor's return and portfolio-variance numericals, the two Quiz 2 practice papers, and the Week 9 and 10 graded assignments (reviewed). The course has no Week 11 content yet. Week 10's beta and CAPM part has no slides; it follows the assignment and standard theory.
 
 ## Week 9 — Returns on assets and diversification
 
@@ -22,7 +22,11 @@ Sources: "Returns, Risk & Diversification" slides, the instructor's return and p
 
 **Mutual funds:** large-, mid-, small-, flexi-cap; debt, hybrid, index, ETF. ★ Riskometer (Low → Very High, SEBI-mandated) shows the risk level, not a guaranteed return. "Very High" = bigger swings and possible losses.
 
+**Basics ("Assets, Investment and Returns" deck):** an expense is spending for current use; an investment commits money today for expected future benefits. Assets are tangible (physical) or financial (a claim or contract). Always identify the holding period before reading a return: 15% in 6 months beats 15% in 2 years.
+
 **Return formulas**
+
+- Absolute return = (Ending value − Initial investment + Income) / Initial investment × 100. ₹10,000 → ₹11,200 + ₹300 dividend = 15%. Held 18 months → (1.15)^(12/18) − 1 = 9.77% a year.
 
 - HPR = (Ending − Beginning + Income) / Beginning. ₹1,00,000 → ₹1,07,000 = 7%.
 - Equity total return = (Sell − Buy + Dividend) / Buy. 10 shares ₹200 → ₹240 + ₹5 dividend = 20% + 2.5% = 22.5%.
@@ -68,3 +72,31 @@ E(X) = 13%, E(Y) = 8.5%; portfolio 16% (good), 1.5% (poor); E(R_p) = 11.65%; var
   - ★ Market risk premium = R_m − R_f = 14% − 6% = 8%.
   - ★ 5% + 0.7 × 8% = 10.6%. 8% + 1.2 × 7.5% = 17%.
 - ★ **Security Market Line (SML)** plots expected return against beta (not SD). Stocks above the SML are undervalued; below, overvalued.
+
+## Quiz 2 practice papers — question patterns
+
+The two practice papers the instructor posted (Set 1 and Set 2) mostly test Weeks 5–8 capital budgeting, plus Week 9 returns. Each pattern below appears in both sets with different numbers. Answers are the instructor's unless marked *(checked)*, where I recomputed one that was missing or wrong.
+
+| Pattern | Rule | Worked answer |
+| --- | --- | --- |
+| Payback period | Add inflows until the investment is recovered; fraction = amount still needed ÷ next year's inflow | ₹7,20,000; inflows 2.1, 2.4, 1.8, 1.5 L → 6.3 L after 3 yrs, 0.9/1.5 = 0.6 → **3.6 years** |
+| Capital rationing, one period | Try every combination within budget (projects are indivisible); pick the highest total NPV | Budget ₹9 L, A 6/3.0, B 5/2.6, C 4/2.2, D 3/1.4 → **B + C, NPV ₹4.8 L** |
+| Capital rationing, two periods | Each combination must fit **both** years' budgets; mutually exclusive projects can't go together | Year 0 ₹7 L / Year 1 ₹3 L → **B + D, NPV ₹3.9 L** (Set 1) |
+| Multiple IRRs | Cash-flow signs change twice (−, +, −) → up to two IRRs | −1,000 / +2,300 / −1,320 → **10% and 20%** |
+| Net working capital | ΔInventory + ΔReceivables − ΔPayables | 90,000 + 60,000 − 40,000 = **₹1,10,000** |
+| Unequal lives (EAA) | EAA = NPV ÷ PV annuity factor for that machine's own life; pick the higher EAA | NPV 28,000 (3 yrs) vs 40,000 (5 yrs) at 8% → 10,864 vs 10,018 → **Machine A** |
+| Operating cash flow | OCF = EBIT(1 − t) + Depreciation; ignore interest (it belongs to financing) | Sales 24 L − 9 L − 3 L − dep 2 L = 10 L; × 0.75 + 2 L = **₹9.5 L** |
+| Initial investment | Opportunity cost of land at **market value** + machinery + installation + working capital; ignore sunk costs (last year's study) | 12 L land + 6 L + 0.4 L + 0.6 L = **₹19 L** |
+| Replacement | New cost + installation − sale value of old machine today | 10 L + 1 L − 3 L = **₹8 L** |
+| Full project NPV | Dep = cost ÷ life; OCF as above; after-tax salvage = salvage × (1 − t); terminal CF = after-tax salvage + WC back; NPV = OCF × PVAF + terminal × PVF − initial | Machinery 10 L, WC 1.2 L, revenue 8 L, costs 3.5 L, 4 yrs, salvage 2 L, 25%, 12% → OCF 4 L, terminal 2.7 L, **NPV ₹2,66,505** |
+| Profitability index | PI = (Investment + NPV) ÷ Investment | A 5 L / 2 L → 1.40; B 4 L / 1.8 L → **1.45, B wins** |
+| Bid price / max price | Maximum price = PV of inflows + PV of salvage (NPV = 0) | 1.5 L × 2.4869 + 40,000 × 0.7513 = **₹4,03,087** |
+| Absolute return with dividends | (Sale + all dividends − purchase) ÷ purchase | 100 sh: buy ₹200, dividends ₹4 + ₹6, sell ₹230 → **20%** |
+| Annualise a multi-year return | (1 + total)^(1/years) − 1 | 21% over 3 yrs → **6.56%** |
+
+Corrections and gaps in the papers:
+- Set 2 full NPV (machinery ₹7.2 L): OCF 2,94,375 × 3.1699 + 1,25,000 × 0.6830 − 8,00,000 = **₹2,18,514** *(checked; the paper says 1,91,000)*.
+- Set 2 second full NPV (left unfinished): OCF ₹3,52,000, after-tax salvage ₹1,05,000, terminal ₹1,95,000 → NPV ≈ **₹1,43,053** *(checked)*.
+- Set 2 rationing questions left blank *(checked)*: 7 L / 3 L budget → B + D, NPV ₹4.4 L; 8 L / 3 L → B + D, ₹4.6 L; ₹10 L budget → A + C, ₹5.3 L; ₹9 L budget → B + C + D, ₹5.0 L.
+- Set 2 EAA: X 11,853 vs Y 11,674 → **X**; A 8,441 vs B 9,243 → **B**.
+- Set 2 absolute return (120 shares): (21,600 + 1,200 − 18,000) ÷ 18,000 = **26.67%** (paper rounds to 26.69).

@@ -1,7 +1,7 @@
 # Marketing Management Weeks 9–11 — Short Notes
 
 Branding (the last part of Product), Promotion, and AI plus Pricing. ★ = asked in a graded question.
-Sources: Week 9 reference slides (Brand Management) and the Week 9 and 10 graded assignments (reviewed). The course has no Week 10 or 11 slides yet. Week 11's graded assignment is still unattempted (due 23 Dec), so Week 11 is from the lecture titles plus standard theory. Verify it against the lectures.
+Sources: Week 9 reference slides (Brand Management), the Week 9 and 10 graded assignments (reviewed), and all 24 Week 10–11 activity assignments (questions read; I did not submit them, so the answers marked ✓ are my own picks, not the portal's key). The course has no Week 10 or 11 slides, and the Week 11 graded assignment is still unattempted (due 23 Dec).
 
 ## Week 9 — Brand management
 
@@ -98,17 +98,73 @@ Sources: Week 9 reference slides (Brand Management) and the Week 9 and 10 graded
 - ★ Taking a stance rivals avoid makes an ad stand out.
 - Digital authenticity, viral ads (emotion, surprise, shareability), user-generated content and managing digital PR.
 
+**From the Week 10 activity questions**
+
+- Promotion = informing, persuading and reminding. A familiar brand showing its pack with no new claim → **reminding**. Off-season resort deals → **smoothing demand across seasons**.
+- Judge a 30%-off weekend offer by that weekend's sales; judge a brand film by memory and preference over months. The buying stage a campaign must move people to = the **Mission**.
+- Advertising strengths: prestige, ease of repetition, **impersonal nature** (good for awkward products like adult diapers), creative flexibility. Weaknesses: high cost, **no direct feedback**, weak push to act, can't be tailored.
+- A paid "sponsored" news-style story = **advertising**. Letters sent only to selected customers from transaction data = **direct and database marketing**.
+- Sales promotion changes **what buyers do now** (try, buy). Loyalty cards → buy more often; free case per 20 for wholesalers → **trade** promotion; monthly sales → **overuse trains buyers to wait**.
+- PR is **earned**, ads are **paid**. CEO explaining governance = corporate PR, judged by trust and share of voice in the business press. PR weakness: **lack of control**. Crisis first statement: specific, honest, time-bound ("Avoid batches 12–14; update by 6 pm"), never denial, silence or blame.
+- Personal selling includes one person presenting to a buying group. Its strength = **adapting to feedback**; it pays off for complex, costly, tailored products (₹5 crore software, not a ₹10 pen).
+- Communication order: **source → encoding → channel → decoding → feedback**. Meaning is made when the receiver decodes (a pun only some get).
+- Hierarchy of effects: awareness, knowledge (cognitive) → liking, preference, **conviction** (affective) → purchase (behavioural). **FCB grid**: high involvement + feeling (₹2 lakh wedding outfit) → show the joy of wearing it; high + thinking → facts.
+- Buyers know and understand but doubt it fits them → stress **how it solves their own problem**.
+- 8 Ms extras: Market (eco-conscious 20–35), Mission (preference 20% → 30% in six months), **Moment** (launch when colleges reopen). **Pulsing** = low all year plus bursts; flighting = on/off; continuous = steady. **Incrementality testing** compares exposed vs unexposed groups. Ad slots = **working (media)** spend; the shoot = **non-working (production)** spend.
+- Unknown product + want trial → free tasting stall. Paid creator posts must be **clearly marked paid** (Indian ad rules). Repeated low-attention exposure still builds memory.
+- Digital: own website = **owned**; unpaid buzz = **earned**; cheap internet and free tools drive more user content; feedback arrives fast; a user who makes her own reel with the product = **creator**; ranking for "maths tuition near me" = **SEO**.
+- Feature → benefit → **personal value** ("You'll feel like the host everyone loves"). Digital-age ads use real customers, a storyline (a person, a problem, a change), face criticism openly, and run as long and short cuts of one campaign.
+- **Uniqueness** = a stance rivals don't take ("Ride at your own pace and arrive calm" when rivals sell speed and price); study rivals' promises and customers' feelings first. One theme across website, event, posters and press = **integrated campaign**.
+- **Authenticity** = a genuine picture including limits ("weaker light on cloudy days"). Fake claims get exposed and criticised; an off-brand stunt (loud film for calm tea) jars; judge viral views by sales too.
+- **Viral**: each viewer shares to two → audience grows every round; open with surprise (toddler dances), add a new surprise rather than repeat a gag, avoid gore (people won't share), test "would it still be interesting without the logo?"
+- **UGC**: a shopper's video review; unprompted (unasked praise) vs brand-encouraged (hashtag + prize: people join because they gain something). Keep the brand's own content and encourage customer posts.
 ## Week 11 — Personal selling, AI for marketing content, and pricing
 
-*From lecture titles and standard theory; verify with the lectures.*
+*From the activity questions and lecture titles; answers are my picks. The "Foundations of Pricing" activity showed no questions.*
 
-- **Personal selling and sales management:** prospecting → pre-approach → approach → presentation → handling objections → closing → follow-up. Manage the sales force through structure (territory, product, customer), size, pay, training and evaluation.
-- **AI for marketing communications:** use the "six human desires" framework from the lecture to test and rewrite copy. Use AI to draft, A/B test and personalise; a human checks brand fit and accuracy.
-- **AI for customer response on social media:** triage by urgency and sentiment, reply fast in the brand voice, take serious complaints to a person, don't fight in public.
-- **Price-setting process:** objective → demand → costs → competitors' prices → method → final price.
-- **Pricing methods:**
-  - Cost-plus: cost × (1 + markup).
-  - Competitor-based (going-rate).
-  - Value-based: price on the value customers perceive.
-- **Strategies:** skimming (high launch price, then lower: innovators, low price sensitivity) vs penetration (low price to win share: price-sensitive, scale economies). Price changes: watch competitor and customer reactions.
-- **Psychology of pricing:** charm prices (₹99), anchoring with a reference price, decoy option, framing, urgency and scarcity, bundling and price structure (per-day framing, subscriptions).
+**Personal selling and sales management**
+
+- Best for complex, expensive, customised products.
+- **Transactional** selling = one-time sale, no further contact (vs relationship, consultative, partnering).
+- Qualify a prospect with **MAD: Money, Authority, Desire**.
+- A **beat** = the fixed route a salesperson follows to visit retail shops.
+- Personal selling = winning customers one by one; sales management = getting results through a team.
+
+**AI for marketing content: the six human desires**
+
+| Desire | Message cue |
+| --- | --- |
+| Familiarity | Traditional recipes, long history, familiar taste |
+| Novelty | Limited edition, new design, exciting features |
+| Trust | Secure transactions, reviews, data protection |
+| Belongingness | "Together, we build a stronger community" |
+| Self-esteem | Status, feeling good about yourself |
+| Simplicity (cognitive fluency) | Easy-to-understand message |
+
+- Use AI to rewrite content so it appeals more, not to change price or quality.
+- Don't stack all six in one message: it becomes complicated. Pick by product category and target audience; adapt by country, since needs differ.
+
+**AI for customer response on social media**
+
+- Complaints are public and shape the brand's image, so reply carefully.
+- **Canned responses** = standard replies not adapted to the situation; avoid them.
+- Good replies: acknowledge the specific problem (the delay, wrong updates), say what action follows, acknowledge when the customer has already explained several times, sound human (natural language, agent's name).
+- Humour only when it fits the brand and the situation. Domino's example: the AI reply was better because it named the long wait and the wrong delivery updates.
+
+**Pricing methods**
+
+- **Cost-plus** = total cost + profit margin. **Competitor-based** = price near rivals (Coca-Cola vs Pepsi). **Value-based** uses **EVC** = competitor's price + extra value of your product: ₹40,000 + ₹20,000 = **₹60,000**.
+- Weigh **perceived value**: customers may value the benefits below what the firm claims.
+
+**Pricing strategies**
+
+- **Skimming**: start high, lower over time. **Penetration**: start low to win share fast (Jio).
+- **Segmented pricing**: different prices to different groups at the same cost to serve. **Geographic pricing**: price by region.
+- **Shrinkflation**: less quantity, same price (100 g → 85 g).
+
+**Psychology of pricing**
+
+- **Heuristics**: mental shortcuts for quick decisions. **Anchoring**: the first price seen shapes later judgments. **Mental accounting**: money sorted into mental buckets.
+- **Charm pricing**: just below round numbers (₹99). **Decoy**: a less attractive option that steers buyers to the preferred one.
+- **Scarcity cues**: "Only 2 left". **Dynamic pricing**: airline fares that move with demand and time. **Drip pricing**: a mandatory fee revealed only at payment. **Freemium**: basic free, advanced paid.
+- Other structures named in the options: bundling, partitioned pricing, add-on pricing, two-part tariff, pay-per-use, captive product pricing.
