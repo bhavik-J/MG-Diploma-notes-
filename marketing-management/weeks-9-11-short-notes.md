@@ -1,7 +1,7 @@
 # Marketing Management Weeks 9–11 — Short Notes
 
 Branding (the last part of Product), Promotion, and AI plus Pricing. ★ = asked in a graded question.
-Sources: Week 9 reference slides (Brand Management), the Week 9 and 10 graded assignments (reviewed), and all 24 Week 10–11 activity assignments (questions read; I did not submit them, so the answers marked ✓ are my own picks, not the portal's key). The course has no Week 10 or 11 slides, and the Week 11 graded assignment is still unattempted (due 23 Dec).
+Sources: Week 9 reference slides (Brand Management), the Week 9 and 10 graded assignments (reviewed), and all 24 Week 10–11 activity assignments (questions read; I did not submit them, so their answers here are my own picks, not the portal's key). The course has no Week 10 or 11 slides, and the Week 11 graded assignment is still unattempted (due 23 Dec).
 
 ## Week 9 — Brand management
 

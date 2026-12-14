@@ -1,7 +1,7 @@
 # Python for Data Analytics Weeks 9–11 — Short Notes
 
 Only what the quizzes test. ★ = asked in a graded question.
-Sources: all Week 9 and 10 lecture slides (Drive, 9.1–9.9 and 10.1–10.10), Week 9 and 10 graded assignments (reviewed). Week 11 slides are not uploaded yet and the Week 11 graded assignment is still unattempted (due 23 Dec), so Week 11 follows the lecture titles and standard theory — check it against the lectures.
+Sources: all Week 9 and 10 lecture slides (Drive, 9.1–9.9 and 10.1–10.10), Week 9 and 10 graded assignments (reviewed). Week 11 slides are not uploaded yet and the Week 11 graded assignment is still unattempted (due 23 Dec), so Week 11 is built from its 10 activity question sets.
 
 ## Week 9 — Regression diagnostics
 
@@ -170,15 +170,66 @@ Sources: all Week 9 and 10 lecture slides (Drive, 9.1–9.9 and 10.1–10.10), W
 
 ## Week 11 — Classification: decision trees and random forests
 
-*From lecture titles and standard theory; verify with the lectures.*
+*From the 10 Week 11 activity question sets (slides aren't posted). I didn't submit them, so the worked answers are my own calculations.*
 
-- **Decision tree:** splits data on the feature that best separates classes; leaves give the class. Easy to read, no scaling needed.
-- **Attribute selection measures**
-  - Entropy H = −Σ pᵢ log₂ pᵢ (0 = pure; 1 = 50/50 for two classes).
-  - Information gain = H(parent) − weighted H(children). Pick the highest.
-  - Gini = 1 − Σ pᵢ² (0 = pure; max 0.5 for two classes). Pick the lowest weighted Gini.
-- **Overfitting in trees:** deep trees memorise noise. Control with `max_depth`, `min_samples_split`, `min_samples_leaf`, pruning.
-- **Random forest:** many trees on bootstrap samples, each split on a random subset of features, majority vote. Lower variance than a single tree; gives feature importances.
-- Python: `DecisionTreeClassifier(criterion="gini"|"entropy", max_depth=…)`, `RandomForestClassifier(n_estimators=…)`, `plot_tree`, `.feature_importances_`.
-- **Comparing models:** logistic regression (interpretable coefficients, linear boundary) vs decision tree (rules, can overfit) vs random forest (more accurate, less interpretable).
-- **Case study:** employee attrition classification.
+**Decision tree basics**
+
+- Supervised; works for classification **and** regression; captures nonlinear relationships; easy to read and visualise.
+- Root node holds the whole training set → internal nodes test an attribute → leaf nodes give the class. **Pruning** removes unwanted branches.
+- Build: start with all training data, pick the best attribute with an **Attribute Selection Measure (ASM)**, split, repeat on each subset until nodes are pure.
+- Weakness: a small change in the training data can produce a very different tree; not immune to overfitting.
+
+**Python**
+
+- `X = df[["Age", "Income", "PreviousPurchases"]]`, `y = df["Purchase"]` (target never in X).
+- `DecisionTreeClassifier()` creates the model; `fit(X, y)` learns the rules; then `predict`. Spending 1000–3000 → 0 and 5000–7000 → 1, so `predict([[4500]])` → **[1]** (split at 4000).
+- `plot_tree(model, feature_names=X.columns, class_names=[...], filled=True)` only draws the tree; it doesn't retrain.
+
+**Attribute selection measures**
+
+```latex
+\text{Gini} = 1 - \sum p_i^2 \qquad \text{Entropy} = -\sum p_i \log_2 p_i \qquad \text{IG} = H_{\text{parent}} - \text{weighted } H_{\text{children}}
+```
+
+- Pure node: Gini = 0, entropy = 0. A 50/50 two-class node has **maximum** impurity (Gini 0.5, entropy 1).
+- A good split lowers the weighted impurity of the children. **CART** (Gini) picks the **lowest** weighted Gini; ID3 picks the **highest** information gain (= lowest weighted entropy after the split).
+- Worked: 5 churn / 15 not → Gini = 1 − (0.25² + 0.75²) = **0.375**. 14 / 6 → **0.42**. 8 / 2 → 0.32.
+- Entropy 30 / 10: −(0.75 × −0.415 + 0.25 × −2) = **0.811**.
+- Weighted Gini = Σ (nₖ/n) × Giniₖ. Gold 8/0, Silver 6/4, Regular 2/10 → (0 + 10 × 0.48 + 12 × 0.278)/30 = **0.271**. Machines 0/10, 5/5, 2/8 → (0 + 0.5 + 0.32)/3 = 0.273.
+- Choosing a split: Subscription (0.48, 0.32 → 0.40) vs Satisfaction (0.42, 0.18 → **0.30**) → pick Satisfaction. Age group (10 × 0.48 + 20 × 0.32 + 30 × 0.18)/60 = 0.277, vs Previous Purchases 0.250 → root = Previous Purchases.
+- Entropy 0.95 at the parent; children's weighted entropy 0.45 / 0.3 / **0.2** / 0.6 → split on the 0.2 attribute (IG 0.75).
+- Below the root, each subset picks its own best attribute (Salaried → Income Group 0.12; Self-employed → Credit History 0.00). A pure subset becomes a leaf; a mixed one splits further.
+
+**Overfitting**
+
+- Great on training data, poor on new data = overfitting (learned noise). Restrict `max_depth` (also `min_samples_split`, `min_samples_leaf`, pruning).
+- Depth 2 / 4 / 8 / none → test accuracy 76% / **87%** / 74% / 61% → choose depth 4 (highest **test** accuracy, not training).
+- `train_test_split(test_size=0.25, random_state=10)`: 25% for testing; `random_state` makes results reproducible; `max_depth=3` is a cap, not a requirement on every branch.
+- `accuracy_score` = correct ÷ total (8 of 10 → 0.80).
+
+**Random forest**
+
+- Many trees, each on a bootstrap sample (**bagging**: trees in parallel; boosting builds them one after another), with random feature subsets; final class by **majority vote**. Individual trees can still be wrong.
+- More **stable**: a single tree swung 74–89% (15 points) across small data changes; the forest stayed 89–92% and averaged higher.
+- Majority vote across 7 trees: count the 1s per row; 4 or more → class 1.
+- `RandomForestClassifier(n_estimators=80)` = 80 trees (not depth). 240 rows with `test_size=0.25` → 60 predictions.
+- Example: tree accuracy 7/10 vs forest 9/10 → forest 20 points better.
+
+**Comparing logistic regression, decision tree, random forest**
+
+| Model | Strength | Watch out |
+| --- | --- | --- |
+| Logistic regression | Interpretable statistical model, fast | Linear boundary |
+| Decision tree | Readable decision rules | Overfits, unstable |
+| Random forest | Usually most accurate and stable | Harder to interpret; not always the best |
+
+- Compare predictions with **y_test**, never y_train. Accuracy gap example: (230 − 195)/250 = 14 points.
+- Pick by business needs: if the bank needs ≥ 85% test accuracy, interpretability and speed → **logistic regression**. To minimise fraud classed as genuine, compare false negatives (actual 1 predicted 0), not just accuracy.
+
+**Case study: employee attrition**
+
+- `pd.crosstab(df["OverTime"], df["Attrition"])` then a bar chart: attrition rate = leavers ÷ group total. It shows association, **not** that overtime causes attrition.
+- Prep: map Yes/No to 1/0; `pd.get_dummies(df["Department"], prefix="Department")` then drop the original. Age, MonthlyIncome, OverTime, JobSatisfaction + 3 department dummies → `X.shape[1]` = **7**.
+- 500 rows with `test_size=0.20` → 400 train, 100 test; `X_test.iloc[[5]]` = the sixth test row; a predicted 1 is a prediction, not a guarantee.
+- Read the confusion matrix (rows = actual, columns = predicted): recall for leavers = TP/(TP + FN), precision = TP/(TP + FP); FN = predicted to stay but left.
+- `model.feature_importances_` ranks features (e.g. OverTime, JobSatisfaction, MonthlyIncome) to guide retention; importance is not causation.
