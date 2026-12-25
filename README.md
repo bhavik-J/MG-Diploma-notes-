@@ -9,31 +9,34 @@ Study notes for the IITM BS Management Diploma (Sep 2026 term), organised by sub
 
 ## 🐍 Python for Data Analytics (MS2201)
 
-| Weeks | Notes |
+| Notes | |
 |---|---|
-| 5–8 | [Full notes](python/weeks-5-8-notes.md) · [Short notes](python/weeks-5-8-short-notes.md) |
-| 9–11 | [Short notes](python/weeks-9-11-short-notes.md) |
+| Full notes | [Weeks 1–12](python/full-notes-weeks-1-12.md) |
+| Short notes | [Weeks 1–12](python/short-notes-weeks-1-12.md) |
 
 ## 💰 Corporate Finance (MS2205)
 
-| Weeks | Notes |
+| Notes | |
 |---|---|
-| 1–4 | [Study guide](corporate-finance/weeks-1-4-study-guide.md) |
-| 5–8 | [Study notes](corporate-finance/weeks-5-8-study-notes.md) · [Week 7 explained: Project Free Cash Flow](corporate-finance/week-7-project-free-cash-flow.md) |
-| 9–10 | [Short notes](corporate-finance/weeks-9-10-short-notes.md) |
+| Full notes | [Weeks 1–12](corporate-finance/full-notes-weeks-1-12.md) |
+| Short notes | [Weeks 1–12](corporate-finance/short-notes-weeks-1-12.md) |
+
+The course page ends at Week 11, so there is no Week 12 content.
 
 ## 🧠 Organisational Behaviour (MS2206)
 
-| Weeks | Notes |
+| Notes | |
 |---|---|
-| 1–4 | [Short notes](organisational-behaviour/weeks-1-4-short-notes.md) |
-| 5–8 | [Summary notes](organisational-behaviour/weeks-5-8-summary-notes.md) · [Quick revision](organisational-behaviour/weeks-5-8-quick-revision.md) |
-| 9–11 | [Short notes](organisational-behaviour/weeks-9-11-short-notes.md) |
+| Full notes | [Weeks 1–12](organisational-behaviour/full-notes-weeks-1-12.md) |
+| Short notes | [Weeks 1–12](organisational-behaviour/short-notes-weeks-1-12.md) |
 
 ## 📈 Marketing Management (MS2207)
 
-| Weeks | Notes |
+| Notes | |
 |---|---|
-| 1–4 | [Short notes](marketing-management/weeks-1-4-short-notes.md) |
-| 5–8 | [Study notes](marketing-management/weeks-5-8-study-notes.md) · [Short notes](marketing-management/weeks-5-8-short-notes.md) |
-| 9–11 | [Short notes](marketing-management/weeks-9-11-short-notes.md) |
+| Full notes | [Weeks 1–12](marketing-management/full-notes-weeks-1-12.md) |
+| Short notes | [Weeks 1–12](marketing-management/short-notes-weeks-1-12.md) |
+
+---
+
+The earlier files, grouped by weeks, are in [`archive/`](archive). They are kept for reference and are no longer updated.
