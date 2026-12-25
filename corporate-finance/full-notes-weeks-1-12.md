@@ -22,6 +22,7 @@ Every concept with worked numbers. ★ = asked in a practice, graded or activity
 - [Appendix B — Assignment traps and Week 7 graded solutions](#appendix-b--assignment-traps-and-week-7-graded-solutions)
 - [Appendix C — Answer key to the Weeks 1–4 quizzes](#appendix-c--answer-key-to-the-weeks-14-quizzes)
 - [Appendix D — Self-test for Weeks 5–8](#appendix-d--self-test-for-weeks-58)
+- [Appendix E — Quiz 2 practice-paper patterns](#appendix-e--quiz-2-practice-paper-patterns)
 
 ## Week 1 — Foundations and the time value of money
 
@@ -1100,12 +1101,14 @@ Tip: when a dividend or rent is paid in **per-share / per-month** terms, multipl
 | ₹1,00,000 → ₹1,12,000 in 18 months | 12% | 1.12^(12/18) − 1 = **7.85%** |
 | 10 shares ₹200 → ₹240, dividend ₹5 each | (400 + 50) ÷ 2,000 = 22.5% | — |
 | Fund NAV ₹20 → ₹23 | 15% | — |
+| ₹10,000 → ₹11,200 + ₹300 dividend, 18 months | 15% | 1.15^(12/18) − 1 = **9.77%** |
 | Flat ₹40 L, rent ₹22,000 × 12, sold ₹44 L after 15 months | (4 + 2.64) ÷ 40 = 16.6% | 1.166^(12/15) − 1 = **13.08%** |
 | Land ₹12.5 L → ₹20 L in 7 years | 60% | 1.6^(1/7) − 1 = **6.94%** |
 | Infosys ₹850 → ₹910, dividend ₹18, 184 days | 9.18% | 1.0918^(365/184) − 1 = **19.0%** |
 | ITC ₹1,250 → ₹1,190, dividend ₹25, 273 days | −2.8% | 0.972^(365/273) − 1 = **−3.73%** |
 
 - Over less than a year, annualising makes the number bigger (gains **and** losses). Over several years it makes it smaller.
+- State the holding period first: 15% in 6 months beats 15% in 2 years.
 - Count **all** income, and all the time held, including months when the flat stood empty.
 - Annualising a six-month gain assumes you could repeat it. That is an assumption, not a forecast.
 
@@ -1597,3 +1600,31 @@ Try each quiz before reading these. Figures are rounded to the nearest rupee or 
 **Answers:** 1) 25 + 35 + 30 = 90 → 3 + 10/40 = **3.25 yrs**. 2) Early recovery limits exposure to obsolescence and uncertainty. 3) 545.45 + 495.87 − 1,000 = **₹41**. 4) Two sign changes → up to two IRRs (here 10% and 20%); IRR rule is ambiguous → use **NPV at the required return**. 5) **A + C** (NPV 6.8 lakh). 6) EAA A = 11,000, B = 10,000 → **A**. 7) (22,000 − 16,000) × 0.79 + 16,000 = **₹20,740**. 8) 5,000 × 0.79 = **₹3,950**. 9) **−10,000, 0, −6,320**. 10) **−7.5%** absolute; 0.925^(12/9) − 1 = **−9.87%** annualised.
 
 *Note:* the Week 6 “Problem solving – I” video on the portal points to the same recording as “Drawback of IRR – II”, so problems 1–2 of that session weren't available; “Problem solving – II” (problems 3–4: XIRR and the crossover rate) is covered above.
+
+## Appendix E — Quiz 2 practice-paper patterns
+
+The two practice papers the instructor posted (Set 1 and Set 2) mostly test Weeks 5–8 capital budgeting, plus Week 9 returns. Each pattern below appears in both sets with different numbers. Answers are the instructor's unless marked *(checked)*, which were recomputed because they were missing or wrong.
+
+| Pattern | Rule | Worked answer |
+| --- | --- | --- |
+| Payback period | Add inflows until the investment is recovered; fraction = amount still needed ÷ next year's inflow | ₹7,20,000; inflows 2.1, 2.4, 1.8, 1.5 L → 6.3 L after 3 yrs, 0.9/1.5 = 0.6 → **3.6 years** |
+| Capital rationing, one period | Try every combination within budget (projects are indivisible); pick the highest total NPV | Budget ₹9 L, A 6/3.0, B 5/2.6, C 4/2.2, D 3/1.4 → **B + C, NPV ₹4.8 L** |
+| Capital rationing, two periods | Each combination must fit **both** years' budgets; mutually exclusive projects can't go together | Year 0 ₹7 L / Year 1 ₹3 L → **B + D, NPV ₹3.9 L** (Set 1) |
+| Multiple IRRs | Cash-flow signs change twice (−, +, −) → up to two IRRs | −1,000 / +2,300 / −1,320 → **10% and 20%** |
+| Net working capital | ΔInventory + ΔReceivables − ΔPayables | 90,000 + 60,000 − 40,000 = **₹1,10,000** |
+| Unequal lives (EAA) | EAA = NPV ÷ PV annuity factor for that machine's own life; pick the higher EAA | NPV 28,000 (3 yrs) vs 40,000 (5 yrs) at 8% → 10,864 vs 10,018 → **Machine A** |
+| Operating cash flow | OCF = EBIT(1 − t) + Depreciation; ignore interest (it belongs to financing) | Sales 24 L − 9 L − 3 L − dep 2 L = 10 L; × 0.75 + 2 L = **₹9.5 L** |
+| Initial investment | Opportunity cost of land at **market value** + machinery + installation + working capital; ignore sunk costs (last year's study) | 12 L land + 6 L + 0.4 L + 0.6 L = **₹19 L** |
+| Replacement | New cost + installation − sale value of old machine today | 10 L + 1 L − 3 L = **₹8 L** |
+| Full project NPV | Dep = cost ÷ life; OCF as above; after-tax salvage = salvage × (1 − t); terminal CF = after-tax salvage + WC back; NPV = OCF × PVAF + terminal × PVF − initial | Machinery 10 L, WC 1.2 L, revenue 8 L, costs 3.5 L, 4 yrs, salvage 2 L, 25%, 12% → OCF 4 L, terminal 2.7 L, **NPV ₹2,66,505** |
+| Profitability index | PI = (Investment + NPV) ÷ Investment | A 5 L / 2 L → 1.40; B 4 L / 1.8 L → **1.45, B wins** |
+| Bid price / max price | Maximum price = PV of inflows + PV of salvage (NPV = 0) | 1.5 L × 2.4869 + 40,000 × 0.7513 = **₹4,03,087** |
+| Absolute return with dividends | (Sale + all dividends − purchase) ÷ purchase | 100 sh: buy ₹200, dividends ₹4 + ₹6, sell ₹230 → **20%** |
+| Annualise a multi-year return | (1 + total)^(1/years) − 1 | 21% over 3 yrs → **6.56%** |
+
+Corrections and gaps in the papers:
+- Set 2 full NPV (machinery ₹7.2 L): OCF 2,94,375 × 3.1699 + 1,25,000 × 0.6830 − 8,00,000 = **₹2,18,514** *(checked; the paper says 1,91,000)*.
+- Set 2 second full NPV (left unfinished): OCF ₹3,52,000, after-tax salvage ₹1,05,000, terminal ₹1,95,000 → NPV ≈ **₹1,43,053** *(checked)*.
+- Set 2 rationing questions left blank *(checked)*: 7 L / 3 L budget → B + D, NPV ₹4.4 L; 8 L / 3 L → B + D, ₹4.6 L; ₹10 L budget → A + C, ₹5.3 L; ₹9 L budget → B + C + D, ₹5.0 L.
+- Set 2 EAA: X 11,853 vs Y 11,674 → **X**; A 8,441 vs B 9,243 → **B**.
+- Set 2 absolute return (120 shares): (21,600 + 1,200 − 18,000) ÷ 18,000 = **26.67%** (paper rounds to 26.69).

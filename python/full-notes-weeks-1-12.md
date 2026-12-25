@@ -1181,6 +1181,16 @@ The spread of errors changes across the range: near $10K predicted sales the err
 
 ★ **Overfitting signal:** train R² 0.96, test R² 0.81. ★ RSS improvement % = (RSS_A − RSS_B) ÷ RSS_A × 100.
 
+### 9.10 Extra points from the slides
+
+- The error assumptions are what make the t-test, F-test and intervals valid. Break them and those can mislead.
+- **VIF inside the standard error:** S_b = Sₑ ÷ √Σ(xⱼ − x̄ⱼ)² × √VIF. At VIF 8.6, 20 quarters of data tell you as much about TV alone as 2–3 independent quarters.
+- Severe multicollinearity = VIF > 10, which is the same as auxiliary R² > 0.90. Salary case: Experience on the other predictors gives R² 0.9961 → 1/0.0039 ≈ 256.
+- ★ Exact link (Electricity = 2 × Hours + 5) → correlation 1 → **perfect** multicollinearity. Drop either.
+- Always **plot before you fit**: R² can look fine while one point steers the line.
+- Flag for review if **either** rule fires: `IQR_Outlier | Z_Outlier`.
+- To detect heteroscedasticity without a plot, split the data into low and high groups and compare residual spread. A ratio under 2 is fine.
+
 ## Week 10 — Time-series forecasting
 
 **The idea:** find which patterns the series contains, pick a method that suits them, and compare methods by their errors.
@@ -1420,6 +1430,30 @@ Accuracy is 88%, yet the model finds only **24% of the people who actually leave
 - **Precision** = of those predicted to leave, how many did. **Recall** = of those who left, how many we caught.
 - Top features: monthly income, age, monthly rate, total working years, overtime.
 - **Limits:** importance is not cause; reasons for leaving are not in the data; retrain as behaviour changes; use it to support people, not to penalise them.
+
+### 11.11 Practice patterns (activity questions)
+
+*These come from the Week 11 activity sets. The answers are worked out, not taken from the portal's key.*
+
+| Pattern | Answer |
+| --- | --- |
+| Gini, 5 churn and 15 stay | 1 − (0.25² + 0.75²) = **0.375** |
+| Gini, 14 and 6 | **0.42** |
+| Entropy, 30 and 10 | **0.811** |
+| Weighted Gini: Gold 8/0, Silver 6/4, Regular 2/10 | (0 + 10 × 0.48 + 12 × 0.278) ÷ 30 = **0.271** |
+| Parent entropy 0.95; children 0.45, 0.30, **0.20**, 0.60 | Split on 0.20; gain **0.75** |
+| Depth 2 / 4 / 8 / none → test accuracy 76, **87**, 74, 61% | Depth **4** (best on **test**) |
+| `n_estimators=80` | 80 trees, not depth |
+| 240 rows, `test_size=0.25` | 60 predictions |
+| 7 trees vote | 4 or more 1s → class 1 |
+| Bank needs ≥ 85% accuracy, explanation and speed | Logistic regression |
+| Avoid calling fraud genuine | Compare **false negatives**, not just accuracy |
+
+- A single tree swung between 74% and 89% when the data changed slightly; the forest stayed at 89–92%.
+- `plot_tree` only draws the tree. It does not retrain it.
+- `pd.crosstab(df["OverTime"], df["Attrition"])` → leavers ÷ group total. This shows association, not cause.
+- `pd.get_dummies(df["Department"], prefix="Department")`: 4 other features + 3 department dummies = 7 columns.
+- `X_test.iloc[[5]]` is the **sixth** test row. Always score against `y_test`, never `y_train`.
 
 ## Week 12 — Clustering
 

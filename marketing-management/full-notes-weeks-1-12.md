@@ -1121,6 +1121,32 @@ People share what fires them up (awe, anger, anxiety), less what makes them sad.
 
 **The brand's job now:** be worth talking about, keep promises, give credit, and measure what you caused.
 
+### Practice cues from the Week 10 activity questions
+
+*The answers are worked out, not taken from the portal's key.*
+
+| Scenario | Concept |
+| --- | --- |
+| Familiar brand shows its pack, no new claim | Reminding |
+| Off-season resort deals | Smoothing demand |
+| Adult-nappy brand prefers ads to salespeople | Impersonal nature of advertising |
+| Paid "sponsored" news-style story | Advertising, not PR |
+| Letters to customers picked from transaction data | Direct and database marketing |
+| Free case per 20 for wholesalers | **Trade** promotion |
+| CEO explains governance to the business press | Corporate PR |
+| First crisis statement | Specific, honest, time-bound: "Avoid batches 12–14; update by 6 pm" |
+| ₹5 crore software vs a ₹10 pen | Personal selling pays only for the first |
+| ₹2 lakh wedding outfit | High involvement + feeling → show the joy |
+| They understand it but doubt it fits them | Show how it solves **their** problem |
+| "Raise preference from 20% to 30% in six months" | Mission |
+| Launch when colleges reopen | Moment |
+| Ad slots vs the shoot | **Working** (media) vs **non-working** (production) spend |
+| Ranking for "maths tuition near me" | SEO |
+| "Ride at your own pace and arrive calm" when rivals sell speed | Uniqueness, a stance rivals avoid |
+| One theme across website, event, posters and press | Integrated campaign |
+| "Weaker light on cloudy days" | Authenticity: admits limits |
+| Hashtag with a prize vs unasked praise | Brand-encouraged vs unprompted UGC |
+
 ## Week 11 — Personal selling, AI in marketing, and pricing
 
 **The idea:** a salesperson wins customers one at a time, AI speeds up the writing, and price is the only P that brings money in.
@@ -1225,7 +1251,7 @@ Results tell you *what* happened; the funnel tells you *where* to help. Companie
 | Simplicity (cognitive fluency) | "One clean portal" |
 | Self-esteem | "Elevates your expertise" |
 
-Ask for one version per desire, then one that blends the best. A person must check facts and brand fit: AI can promise things the product does not do.
+Ask for one version per desire, then one that blends the few that suit your audience. A person must check facts and brand fit: AI can promise things the product does not do.
 
 **Replying to complaints (FedEx case).** The original reply was polite with a next step, but generic, ignored the real worry ("is my package lost?") and asked for every detail at once.
 
@@ -1360,6 +1386,17 @@ EVC = 75,000 + (20% − 1%) × 100,000 − 2,500 × 5 = 75,000 + 19,000 − 12,5
 | Printer A ₹3,499 + ₹1,200 every 2 months; B ₹12,999 + ₹500 every 6 months; 2 years | ₹17,899 vs ₹14,999 → **B is ₹2,900 cheaper** |
 
 **Dark patterns (India's CCPA guidelines, 2023, list 13).** The lecture's fake flight page: "2 seats left" and a resetting timer = **false urgency**; pre-ticked seat and insurance = **basket sneaking**; fee shown last = **drip pricing**; "No thanks, I'll risk travelling unprotected" = **confirm-shaming**. ₹4,999 became ₹5,997, about 20% more. Laws and rules change, so check the current text before relying on it.
+
+### Practice cues from the Week 11 activity questions
+
+*The answers are worked out, not taken from the portal's key.*
+
+- **Beat** = a salesperson's fixed route of shops.
+- Match the desire to the cue: old recipes = familiarity; limited edition = novelty; secure payment and reviews = trust; "together we build a stronger community" = belonging; status = self-esteem; easy message = simplicity.
+- Do not force **all six** desires into one message; it gets complicated. Pick by product and audience, and adapt by country. AI rewrites the message, not the price or the quality.
+- **Canned response** = a standard reply not fitted to the situation. Humour only when it suits the brand and the moment. The better Domino's reply named the long wait **and** the wrong updates.
+- **EVC:** rival ₹40,000 + extra value ₹20,000 = **₹60,000**. Customers may value it at less than the firm claims.
+- **Segmented pricing** = different prices to different groups at the same cost to serve.
 
 ## Week 12 — Online pricing, distribution, execution
 
